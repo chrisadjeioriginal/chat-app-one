@@ -1,0 +1,118 @@
+body{
+    background-color: rgb(2, 25, 18);
+}
+
+#login-box-border{
+
+    position: absolute;
+    width: 575px;
+    height: 350px;
+    background-color: rgba(32, 51, 32, 0.802);
+    border-radius: 82px;
+   
+   
+    top:50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+#login-box{
+
+    position: relative;
+    width: 544px;
+    height: 320px;
+    background-color: rgba(77, 104, 77, 0.802);
+    border-radius: 80px;
+   
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    top:50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    gap: 10px;
+
+}
+
+#title{
+    position: relative;
+
+    text-shadow: 5px 5px 1px rgba(11, 30, 11, 0.703);
+    border-radius: 20px;
+    
+
+    text-align: center;
+    justify-content: center;
+    font-family: cursive;
+    color: white;
+
+}
+
+#form-holder{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    
+   
+}
+
+
+.field{
+    position: relative;
+  
+    font-family: cursive;
+    color:white;
+
+}
+
+input{
+    background-color: rgb(35, 58, 35);
+    border-style:double;
+    border-color: aquamarine;
+    border-radius: 8px;
+
+}
+
+#button-holder{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+}
+
+button{
+    width: 100px;
+    border-radius: 10px;
+    font-family: cursive;
+    
+}
+
+
+a{
+    position: relative;
+    text-decoration: none;
+    color: white;
+    font-family: cursive;
+   
+}
+
+
+a :hover{
+
+    text-decoration:underline;
+    
+   
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="SignIn/SignIn.css" />
+  </head>
+  <body>
+    <div id="login-box-border">
+      <div id="login-box">
+
+        <div id="title"><h1>WondeR</h1></div>
+
+        <div id="form-holder">
+
+          <form id ="myform"  method="POST" action="/verify">
+
+            <div class="field">
+              
+              <label for="username">USERNAME:&nbsp;&nbsp;</label>
+              <input id="username" name= "username" type="text "class="inputs"></input>
+
+            </div>
+           
+
+            <div class="field">
+              <label for="password">PASSWORD:&nbsp;&nbsp;&nbsp;&nbsp;</label>
+            
+              <input id="password" name="password" type="password" class="inputs"></input>
+            </div>
+
+
+
+            <div id="button-holder" type="submit"><button  id="sign-in-button">SIGN IN</button></div>
+            
+          
+
+          </form>
+
+          <a href="/signup" target="_blank"><p>Sign Up</p></a>
+
+
+          
+
+
+
+        </div>
+       
+
+
+      </div>
+    </div>
+    <script src="SignIn/SignIn.js"></script>
+  </body>
+</html>

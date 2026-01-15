@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../SignUp/signup.css" />
+  </head>
+  <body>
+    <div id="login-box-border">
+      <div id="login-box">
+        <div id="title"><h1>SIGN UP</h1></div>
+
+        <div id="form-holder">
+          <form id="myform" method="POST" action="/register">
+            <div class="field">
+              <label for="username">USERNAME:&nbsp;&nbsp;</label>
+              <input class="inputs" id="username" name="username" type="text" />
+            </div>
+
+            <div class="field">
+              <label for="password">PASSWORD:&nbsp;&nbsp;&nbsp;&nbsp;</label>
+
+              <input
+                class="inputs"
+                id="password"
+                name="password"
+                type="password"
+              />
+            </div>
+
+            <div id="button-holder">
+              <button type="submit">SIGN UP</button>
+            </div>
+          </form>
+
+          <a href="/" target="_blank"><p>Back</p></a>
+        </div>
+      </div>
+    </div>
+    <script src="SignUp/signup.js"></script>
+  </body>
+</html>
